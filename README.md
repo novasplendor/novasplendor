@@ -8,7 +8,8 @@
 [![Hits](https://hits.sh/github.com/4RI-ZONA.svg?style=for-the-badge&label=views&extraCount=3&color=222939&labelColor=494c5a&logo=googlegemini)](https://hits.sh/github.com/4RI-ZONA/)[![Hits](https://hits.sh/github.com/4RI-ZONA.svg?style=for-the-badge&label=stars&extraCount=4&color=242239&labelColor=b7bebf&logo=googlegemini)](https://hits.sh/github.com/4RI-ZONA/)
 
 
-<img width="1552" height="986" alt="IMG_20261127_205434-removebg-preview (4)" src="https://github.com/user-attachments/assets/e1073268-4f33-4a58-987e-8c9a84fc0168" />
+<img width="1552" height="986" alt="IMG_20261127_205434-removebg-preview (5)" src="https://github.com/user-attachments/assets/8b02c875-fc93-4f9a-b8a4-f6008c29c27e" />
+
 
 <img width="1075" height="325" alt="image-0a78-gradientmap pro" src="https://github.com/user-attachments/assets/2e8f519b-e0e6-463d-bba4-a96a24904f4e" />
 
